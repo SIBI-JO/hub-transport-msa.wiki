@@ -1,6 +1,7 @@
 # 팀원 역할분담
 
 # 서비스 구성 및 실행방법
+- [서비스 구성 및 실행방법](https://github.com/SIBI-JO/hub-transport-msa/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B5%AC%EC%84%B1-%EB%B0%8F-%EC%8B%A4%ED%96%89%EB%B0%A9%EB%B2%95)
 
 # 프로젝트 목적/상세
 
