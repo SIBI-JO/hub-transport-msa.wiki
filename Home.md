@@ -1,9 +1,9 @@
 # 프로젝트 목적 / 상세
 
-## 1-1) 프로젝트 목적
+## 1) 프로젝트 목적
 - MSA 기반 국내 B2B 물류 및 배송 관리 시스템 구축
 
-## 1-2) 프로젝트 상세
+## 2) 프로젝트 상세
 ### 주요 기능 및 시나리오
 
 - 허브 관리: 전국 17개 허브의 위치 및 상태 관리
@@ -23,6 +23,11 @@
 - 모노레포 방식의 프로젝트 구성
 
 # 인프라 설계도
+## 1) 인프라 설계도
+![image](https://github.com/user-attachments/assets/ce9dab7a-260c-414f-95f3-28be81d6bfca)
+## 2) API Gateway Filter 상세 구조
+![image](https://github.com/user-attachments/assets/d1494d7f-f07d-4bb5-887c-cdf70b07d369)
+
 
 # 서비스 구성 및 실행방법
 - [서비스 구성 및 실행방법](https://github.com/SIBI-JO/hub-transport-msa/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B5%AC%EC%84%B1-%EB%B0%8F-%EC%8B%A4%ED%96%89%EB%B0%A9%EB%B2%95)
